@@ -30,4 +30,4 @@ Built for Rajasthan Royals SupeRR Selector Season 2, this cricket scouting dashb
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anmol-gupta) · [Portfolio](https://my-personal-website-seven-xi.vercel.app/) · [anmolgupta262186@gmail.com](mailto:anmolgupta262186@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/anmol-gupta-25365b398/) · [Portfolio](https://my-personal-website-seven-xi.vercel.app/) · [anmolgupta262186@gmail.com](mailto:anmolgupta262186@gmail.com)
