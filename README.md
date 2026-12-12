@@ -5,7 +5,6 @@ I'm a B.Tech student in Artificial Intelligence & Data Science at Ramaiah Instit
 
 ## Featured projects
 
-## Featured projects
 
 ### [ContextForge](https://github.com/anmolgupta262186-ctrl/ContextForge)
 
