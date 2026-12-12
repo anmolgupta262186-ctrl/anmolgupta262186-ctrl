@@ -1,6 +1,7 @@
 # Anmol Gupta
 
-I’m seeking **AI/ML and software engineering internships** while pursuing a B.Tech in Artificial Intelligence and Data Science at Ramaiah Institute of Technology (2024–2028). My interests include machine learning, generative AI, context engineering, backend engineering, and MLOps.
+I'm a B.Tech student in Artificial Intelligence & Data Science at Ramaiah Institute of Technology (2024–2028), interested in building practical software systems. My work focuses on Machine Learning, Generative AI, Backend Engineering, Context Engineering, and MLOps, with an emphasis on solving real-world problems.
+
 
 ## Featured projects
 
